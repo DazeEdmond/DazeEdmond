@@ -15,15 +15,13 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 
 <h3 align="left">⭐ Technologies I am interested in</h3>
 
-- Backend Development
+- Web Development
 - Desktop Application Development
-- Game Development
-- Software Architecture
-- Server Administration
-- Cloud Computing
-- Cloud Architecture
-- Cloud Infrastructure
+- Systems & Server Administration
+- Cloud Computing & DevOps
 - Database Systems
+- Software Architecture & Distributed Systems
+- Game Development
 
 ### <h2>⚙️ Github stats:</h2> 
 
