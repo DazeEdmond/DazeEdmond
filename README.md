@@ -41,6 +41,15 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
   </a>
 </p>
 
+### <h2>📞 Contact</h2>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/didier-sandoval-598a85406/"><img src="https://img.shields.io/badge/-Linkedin-0077B5.svg?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
+<a href="mailto:dj03gamer@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
+<a href="https://www.freelancer.es/u/DazeEdmond"><img src="https://img.shields.io/badge/Freelancer-%2329B2FE.svg?style=for-the-badge&logo=Freelancer&logoColor=white"/></a>
+<a href="https://discord.com/users/867811740690546699"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white"/></a>
+</p>
+
 ## <h2>💻 Programming Languages:</h2> 
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
@@ -102,13 +111,4 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 
 <p align="center">
   <img src="https://github.com/DazeEdmond/DazeEdmond/raw/output/github-contribution-grid-snake-dark.svg" alt="snake"></center>
-</p>
-
-### <h2>📞 Contact</h2>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/didier-sandoval-598a85406/"><img src="https://img.shields.io/badge/-Linkedin-0077B5.svg?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:dj03gamer@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.freelancer.es/u/DazeEdmond"><img src="https://img.shields.io/badge/Freelancer-%2329B2FE.svg?style=for-the-badge&logo=Freelancer&logoColor=white"/></a>
-<a href="https://discord.com/users/867811740690546699"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white"/></a>
 </p>
