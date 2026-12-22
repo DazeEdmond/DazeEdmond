@@ -13,13 +13,13 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica).
 
 <p align="center">
   <a href="https://github.com/DazeEdmond">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DazeEdmond&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DazeEdmond&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   </a>
   <a href="https://github.com/DazeEdmond">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DazeEdmond&layout=compact&langs_count=8&theme=algolia"/>
+    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DazeEdmond&layout=compact&langs_count=8&theme=algolia"/>
   </a>
 </p>
 
 <p align="center">
-  <!-- <img src="https://github.com/MedinaPedroDev/MedinaPedroDev/raw/output/github-contribution-grid-snake-dark.svg" alt="snake"></center> -->
+  <img src="https://github.com/DazeEdmond/DazeEdmond/raw/output/github-contribution-grid-snake-dark.svg" alt="snake"></center>
 </p>
