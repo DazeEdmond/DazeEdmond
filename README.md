@@ -6,16 +6,12 @@
 
 Welcome to my portfolio of personal and professional projects.
 
-I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. I currently enjoy learning new technologies for desktop and web application development.
+I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. I currently enjoy learning new technologies for desktop and web application development. I am interested in learning more about the cloud and software architecture. As a hobby, I am trying to learn Unity on my own.
 
 <h3 align="left">🔤 Languages</h3>
 
 - Spanish
 - English
-
-
-
-
 
 ## <h2>💻 Programming Languages:</h2> 
 
