@@ -13,6 +13,11 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica).
 
 <p align="center">
   <a href="https://github.com/DazeEdmond">
+    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=DazeEdmond&theme=holi-theme">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/DazeEdmond">
     <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DazeEdmond&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   </a>
 </p>
