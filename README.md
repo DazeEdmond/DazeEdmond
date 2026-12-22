@@ -13,6 +13,19 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 - Spanish
 - English
 
+<h3 align="left">⭐ Technologies I am interested in</h3>
+
+- Backend Development
+- Desktop Application Development
+- Game Development
+- Software Architecture
+- Server Administration
+- Cloud Computing
+- Cloud Architecture
+- Cloud Infrastructure
+- Database Systems
+
+
 ## <h2>💻 Programming Languages:</h2> 
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
