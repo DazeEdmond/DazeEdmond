@@ -11,6 +11,10 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 - Spanish
 - English
 
+
+
+
+
 ## <h2>💻 Programming Languages:</h2> 
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
