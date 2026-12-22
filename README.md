@@ -25,6 +25,23 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 - Cloud Infrastructure
 - Database Systems
 
+### <h2>⚙️ Github stats:</h2> 
+
+<p align="center">
+  <a href="https://github.com/DazeEdmond">
+    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=DazeEdmond&theme=radical">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/DazeEdmond">
+    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DazeEdmond&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/DazeEdmond">
+    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DazeEdmond&layout=compact&langs_count=8&theme=radical"/>
+  </a>
+</p>
 
 ## <h2>💻 Programming Languages:</h2> 
 
@@ -82,24 +99,6 @@ I am a computer engineering student at TEC(Instituto tecnologico de Costa Rica. 
 ## <h2>📄 Other Technologies:</h2> 
 
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
-### <h2>⚙️ Github stats:</h2> 
-
-<p align="center">
-  <a href="https://github.com/DazeEdmond">
-    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=DazeEdmond&theme=radical">
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/DazeEdmond">
-    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DazeEdmond&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/DazeEdmond">
-    <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DazeEdmond&layout=compact&langs_count=8&theme=radical"/>
-  </a>
-</p>
 
 ### <h2>💻 Contributions</h2>
 
