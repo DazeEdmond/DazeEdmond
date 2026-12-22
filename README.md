@@ -1,6 +1,5 @@
 <img width="480" height="96" alt="image" src="https://github.com/user-attachments/assets/e4a383e4-f79b-4308-a610-f316282505e9" align='center'/>
 
-### <h1 align="center"> Hi </h1>
 ### <h1 align="center">Hi there<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">, Daze here at your service 🫡</h1>
 
 <img width="240" height="240" alt="codeGIF" src="https://github.com/user-attachments/assets/86673243-6a89-4bcc-89b3-8ec351b735bb" align='right'/>
